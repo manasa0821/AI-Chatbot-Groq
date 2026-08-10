@@ -1,0 +1,4 @@
+groq
+python-dotenv
+streamlit
+#This file tells someone else which Python packages are needed to run your project.
